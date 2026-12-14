@@ -181,6 +181,18 @@ def inject_styles() -> None:
             color: #F8FAFC !important;
             font-weight: 700 !important;
         }}
+        /* Uploaded file chip inside uploader: dark background + bright text */
+        div[data-testid="stFileUploaderFile"],
+        div[data-testid="stFileUploaderFile"] > div {{
+            background-color: #223A46 !important;
+            border: 1px solid #4E727D !important;
+            border-radius: 8px !important;
+        }}
+        div[data-testid="stFileUploaderFile"] *,
+        div[data-testid="stFileUploaderFileName"],
+        div[data-testid="stFileUploaderFile"] small {{
+            color: #F8FAFC !important;
+        }}
         /* KPI cards: darker muted tones */
         .kpi-card {{
             border-radius: 10px;
